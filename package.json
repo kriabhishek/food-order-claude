@@ -1,0 +1,20 @@
+{
+  "name": "food-order-claude",
+  "version": "1.0.0",
+  "description": "AI-powered food ordering across Uber Eats and DoorDash via Claude Code + Playwright. Cross-platform price comparison, restaurant discovery, and add-to-cart automation.",
+  "main": "food-order.js",
+  "scripts": {
+    "login:ubereats": "node session.js ubereats",
+    "login:doordash": "node session.js doordash",
+    "postinstall": "npx playwright install chromium"
+  },
+  "keywords": ["food-delivery", "uber-eats", "doordash", "playwright", "claude-code", "price-comparison", "automation"],
+  "author": "Abhishek Krishnan",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.58.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

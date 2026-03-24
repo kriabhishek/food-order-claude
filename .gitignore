@@ -1,0 +1,7 @@
+node_modules/
+*_cookies.json
+output/
+*.png
+.food-order/
+.DS_Store
+*.log
